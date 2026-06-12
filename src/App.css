@@ -1,0 +1,34 @@
+.swal2-container {
+    z-index: 999999 !important;
+}
+
+.funrun-popup {
+    border-radius: 24px !important;
+    overflow: hidden !important;
+}
+
+.funrun-popup .swal2-confirm {
+    border-radius: 12px !important;
+    font-weight: 700 !important;
+    padding: 12px 24px !important;
+}
+
+.swal2-popup {
+    border-radius: 22px !important;
+}
+
+.swal2-icon {
+    margin-top: 10px !important;
+    margin-bottom: 8px !important;
+    transform: scale(0.85);
+}
+
+.swal2-actions {
+    margin-top: 14px !important;
+}
+
+.swal2-confirm {
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    padding: 10px 22px !important;
+}
